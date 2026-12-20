@@ -8,5 +8,10 @@
     "type": "custom-link",
     "label": "Правила",
     "link": "/info/rules"
+  },
+  {
+    "type": "custom-link",
+    "label": "Механики",
+    "link": "/info/mechanics"
   }
 ]

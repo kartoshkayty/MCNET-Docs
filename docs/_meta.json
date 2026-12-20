@@ -5,13 +5,6 @@
     "label": "ОСНОВНОЕ"
   },
   {
-    "type": "dir",
-    "name": "mechanics",
-    "label": "Механики",
-    "collapsible": false,
-    "collapsed": false
-  },
-  {
     "type": "dir-section-header",
     "name": "seasons",
     "label": "СЕЗОНЫ"
