@@ -1,6 +1,6 @@
 > For AI agents: the complete documentation index is available at /llms.txt, the full documentation bundle is available at /llms-full.txt.
 
-# Механики
+# 
 
 :::note ПОДСКАЗКА
 Играть на сервере **можно без установки каких-либо модов**. Мы поддерживаем их использование для более удобного и интересного взаимодействия между игроками, без какого-либо влияния на игровой процесс.
