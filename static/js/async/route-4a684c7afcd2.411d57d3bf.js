@@ -1,6 +1,6 @@
 "use strict";(self.rspackChunkrspress_doc_template=self.rspackChunkrspress_doc_template||[]).push([["k"],{Du(e,t,r){r.N(t),r.d(t,{default:()=>i});var s=r.r("A"),n=r.r("R"),a=r.p+"static/image/2seasonart.3b826e2d4f.png",c=r.r("v");function d(e){let t={a:"a",code:"code",h2:"h2",img:"img",p:"p",strong:"strong",...n.R(),...e.components};return(0,s.jsxs)(s.Fragment,{children:[(0,s.jsx)(t.p,{children:(0,s.jsx)(t.img,{alt:"Изображение",src:a})}),`
 `,`
-`,(0,s.jsxs)(c.P,{type:"note",title:"ИНФОРМАЦИЯ О СЕЗОНЕ",children:[(0,s.jsxs)(t.p,{children:[(0,s.jsx)(t.code,{children:"26.3"})," ",(0,s.jsx)(t.code,{children:"24.12.2026"})]}),(0,s.jsxs)(t.p,{children:["Этот сезон ",(0,s.jsx)("span",{style:{color:"#42d415ff"},children:(0,s.jsx)(t.strong,{children:"всё еще идет"})}),". Скачать карту пока невозможно."]})]}),`
+`,(0,s.jsxs)(c.P,{type:"note",title:"ИНФОРМАЦИЯ О СЕЗОНЕ",children:[(0,s.jsxs)(t.p,{children:[(0,s.jsx)(t.code,{children:"26.3"})," ",(0,s.jsx)(t.code,{children:"24.12.2026"})]}),(0,s.jsxs)(t.p,{children:["Сезон ",(0,s.jsx)("span",{style:{color:"#42d415ff"},children:(0,s.jsx)(t.strong,{children:"активен"})}),". Скачать карту пока невозможно."]})]}),`
 `,(0,s.jsxs)(t.h2,{id:"история",children:[(0,s.jsx)(t.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#история",children:"#"}),"История"]}),`
 `,(0,s.jsx)(t.p,{children:"Начало"}),`
 `,(0,s.jsxs)(t.h2,{id:"игроки",children:[(0,s.jsx)(t.a,{className:"rp-header-anchor","aria-hidden":"true",tabIndex:"-1",href:"#игроки",children:"#"}),"Игроки"]}),`
