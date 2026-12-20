@@ -343,7 +343,7 @@ url: /other/faq.md
 
 | 01 Как подключиться к серверу? |
 | - |
-| У нас имеется целых 3 адреса для подключения: `play.minecis.net`, `eu.minecis.net` и `ru.minecis.net`. Если вы играете с Bedrock Edition, то в поле **Порт** укажите `19132`. |
+| У нас имеется целых 3 адреса для подключения: `play.minecis.net`, `eu.minecis.net` и `ru.minecis.net`. |
 
 ## \{#faq2}
 
