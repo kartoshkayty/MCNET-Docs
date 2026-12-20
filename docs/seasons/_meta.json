@@ -1,0 +1,14 @@
+[
+  {
+    "type": "custom-link",
+    "label": "1 сезон",
+    "link": "/seasons/season1",
+    "tag": "deprecated"
+  },
+  {
+    "type": "custom-link",
+    "label": "2 сезон",
+    "link": "/seasons/season2",
+    "tag": "new"
+  }
+]

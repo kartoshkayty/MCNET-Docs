@@ -13,6 +13,11 @@
   },
   {
     "type": "dir-section-header",
+    "name": "seasons",
+    "label": "СЕЗОНЫ"
+  },
+  {
+    "type": "dir-section-header",
     "name": "other",
     "label": "ПРОЧЕЕ"
   }
