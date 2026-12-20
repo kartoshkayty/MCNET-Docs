@@ -11,4 +11,17 @@ import type { TagInfo } from './theme/components/Tag/TagInfo';
  *  icon: 'deprecated',
  *}
  */
-export const tags: TagInfo[] = [];
+export const tags: TagInfo[] = [
+  {
+    key: 'deprecated',
+    text: 'окончен',
+    type: 'danger',
+    outline: false,
+  },
+  {
+    key: 'new',
+    text: 'новое',
+    type: 'tip',
+    outline: false,
+  },
+];
