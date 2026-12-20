@@ -2,3 +2,4 @@
 import './index.css';
 
 export * from '@rspress/core/theme-original';
+export { Tag } from './components/Tag/index';
