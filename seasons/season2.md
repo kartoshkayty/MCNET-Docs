@@ -17,4 +17,4 @@
 
 ## Игроки
 
-На сервере играло **1 игрок**, среди них: `Putin`
+На сервере играло **28 игроков**, среди них: `los_potatos`, `n3kt0`, `FoidKiller_1337`, `makakavich_`, `__BalVan4ik__`, `olga_300m_otvas`, `manev3x`, `PavStand`, `stepoKH`, `SirLagoon`, `x_gume_x1`, `MrDuckMegaPro988`, `fosterrrrrr`, `MayorKley`, `EvilNubz`, `bob4ik257`, `S0KAA`, `RyderKun_`, `Miner_071`, `abamachka`, `Loony2442`, `Noro_Chatyan`, `kirill_kruto`, `_Xindot_`, `RealyBulka`, `BelIAWhite`, `ScopeAi` и `ZvezdniyChel`
